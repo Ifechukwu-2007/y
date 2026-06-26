@@ -1,2 +1,5 @@
-# y
-iuyhkhik
+# kujar
+Kujar is a payment-link platform aimed at businesses in markets where collecting payments online still tends to be manual — sharing bank account numbers, waiting for a transfer, then confirming it via a screenshot. That process is slow and easy to mess up (wrong account, no proof, no record).
+Kujar's core idea: a business creates a shareable payment link, sends it through whatever channel they already use to talk to customers — WhatsApp, SMS, email, social media — and the customer pays directly through that link instead of doing a manual bank transfer. On the business side, there's a dashboard to track transactions and monitor revenue in one place, instead of cross-referencing chat screenshots with bank statements.
+It sits in the same general space as Paystack, Flutterwave, and Stripe Payment Links, but the angle is specifically on replacing that manual "send account number → wait → confirm" workflow that's still common in a lot of these markets.
+Want me to go deeper on any part — positioning vs. Paystack/Flutterwave specifically, the dashboard/feature set, or a go-to-market angle?
